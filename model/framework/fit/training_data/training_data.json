@@ -1,0 +1,37 @@
+{
+  "eos_id": "eos57bx",
+  "slug": "reinvent4-mol2mol-scaffold",
+  "task": "Sampling",
+  "subtask": "Generation",
+  "status": "pointers_only",
+  "caveat": "Two generators, trained on pairs of molecules with the same scaffold or the same generic scaffold. The authors published the pairs, together with those of their other models.",
+  "licence_note": "The pairs come from ChEMBL 28, CC BY-SA 3.0, kept from the October record. The authors' Zenodo deposit is CC BY 4.0.",
+  "label_origin": "none",
+  "negatives": "none",
+  "training_subset": "none",
+  "data_match": "none",
+  "libraries": [
+    {
+      "name": "chembl28-pairs-scaffold",
+      "status": "pointer",
+      "dataset_role": "generative-training",
+      "dataset": "Pairs of molecules from the same publication in ChEMBL 28, with the same Murcko scaffold or the same generic scaffold",
+      "label_type": "none",
+      "reason_code": "public_dataset",
+      "reason": "Public archive of 3.2 GB with all the pair sets of the paper, so it is linked.",
+      "dataset_url": "https://zenodo.org/records/6319821",
+      "data_license": "CC-BY-SA-3.0",
+      "data_license_source": "https://chembl.gitbook.io/chembl-interface-documentation/about",
+      "data_license_basis": "database-terms",
+      "evidence": "The two shipped files are identical to those in the REINVENT4 deposit (Zenodo 15641297, md5 601d09cb and d256fc90). He et al. 2022 (PMC8962145), table 2, gives the pair counts. The deposit's data/scaffold_generic/train.csv has 4,127,058 rows (counted 2026-12-24); the scaffold training file was not counted.",
+      "confidence": "high",
+      "note": "Training pairs: 2,850,180 with the same scaffold and 4,127,058 with the same generic scaffold. The number of molecules is not given.",
+      "source_key": "folders data/scaffold and data/scaffold_generic"
+    }
+  ],
+  "migration": {
+    "from": "October 2026 collection record (README and tables)",
+    "collected": "October 2026",
+    "converted": "2026-12-24"
+  }
+}
